@@ -11,6 +11,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+  const handleToggleSidebar = () => setIsSidebarOpen((prev) => !prev);
 
   return (
     <html lang="en">
@@ -23,7 +24,7 @@ export default function RootLayout({
 
         {/* Main content */}
         <div className="flex-1 flex flex-col h-screen overflow-hidden">
-          <Navbar onMenuClick={() => setIsSidebarOpen(true)} />
+          <Navbar onMenuClick={handleToggleSidebar} />
           <main className="flex-1 overflow-y-auto p-6">{children}</main>
         </div>
       </body>
