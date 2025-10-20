@@ -18,7 +18,7 @@ export default function Navbar({ onMenuClick }: NavbarProps) {
       </button>
 
       <h1 className="text-lg font-semibold text-gray-700 hidden md:block">
-        Dashboard Overview
+        Welcome to Dashboard
       </h1>
 
       <div className="flex items-center gap-4">
